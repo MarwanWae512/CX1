@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا | CX1</title>
+<meta name="description" content="نرد خلال يوم عمل واحد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="grid-field"></div>
+
+<header>
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo" data-logo="34"><span>CX1</span></a>
+
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="services.html">خدماتنا</a>
+      <a href="industries.html">القطاعات</a>
+      <a href="portfolio.html">أعمالنا</a>
+      <a href="case-studies.html">مصادر</a>
+      <a href="careers.html">الوظائف</a>
+      <a href="contact.html" class="active">تواصل معنا</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن/الفاتح">
+  <i class="fa-solid fa-sun"></i>
+</button>
+      <div class="lang-toggle mono"><span class="on">ar</span><span>en</span></div>
+      <a href="contact.html#quote" class="btn btn-ghost">اطلب عرض سعر</a>
+      <a href="contact.html#consultation" class="btn btn-solid">استشارة مجانية</a>
+      <button class="menu-toggle" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ BREADCRUMB ============ -->
+<div class="crumb-row">
+  <div class="wrap crumb mono">
+    <a href="index.html">الرئيسية</a>
+    <span class="sep">/</span>
+    <span class="now">تواصل معنا</span>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" style="padding-bottom:64px;">
+  <div class="wrap">
+    <div class="eyebrow"><i class="fa-solid fa-comments"></i> تواصل معنا</div>
+    <h1>لنتحدث عن <em>مشروعك</em>.</h1>
+    <p class="hero-sub">نرد خلال يوم عمل واحد.</p>
+  </div>
+</section>
+
+<!-- ============ CONTACT FORM + INFO ============ -->
+<section class="pad border-top">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <span class="icon-box"><i class="fa-solid fa-location-dot"></i></span>
+
+        <div class="info-block">
+          <h4>المكتب</h4>
+          <p>Office 10, Level 5, Tower 1, Golden Mall, Vodafone Square, 6th of October City, Giza</p>
+        </div>
+        <div class="info-block">
+          <h4>البريد الإلكتروني</h4>
+          <p><a href="mailto:Contact@cx1.online">Contact@cx1.online</a></p>
+        </div>
+        <div class="info-block">
+          <h4>الهاتف</h4>
+          <p><a href="tel:+201110074200" class="mono" style="direction:ltr; display:inline-block;">+201110074200</a></p>
+        </div>
+        <div class="info-block">
+          <h4>ساعات العمل</h4>
+          <p>من السبت إلى الجمعة، 9:00 صباحًا – 6:00 مساءً بتوقيت مصر </p>
+        </div>
+
+        <div class="map-box">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <span>موضع الخريطة — سيتم تضمين خرائط جوجل هنا</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-head" style="margin-bottom:24px;">
+          <div>
+            <h2 style="font-size:22px;">أرسل لنا رسالة</h2>
+          </div>
+        </div>
+        <p class="form-note">كلما شاركت تفاصيل أكثر، كلما تمكّنا من تقدير نطاق مشروعك بشكل أسرع.</p>
+
+        <form class="form-grid" onsubmit="event.preventDefault();">
+          <div class="field"><label>الاسم الكامل <span class="req">*</span></label><input type="text" required></div>
+          <div class="field"><label>اسم الشركة</label><input type="text"></div>
+          <div class="field"><label>البريد الإلكتروني للعمل <span class="req">*</span></label><input type="email" required></div>
+          <div class="field"><label>رقم الهاتف</label><input type="tel"></div>
+          <div class="field"><label>الدولة</label><input type="text"></div>
+          <div class="field">
+            <label>الخدمة المطلوبة <span class="req">*</span></label>
+            <select required id="serviceSelectMain"><option value="">اختر خدمة</option></select>
+          </div>
+          <div class="field">
+            <label>الميزانية التقديرية</label>
+            <select>
+              <option value="">اختر نطاقًا</option>
+              <option>أقل من 10 آلاف دولار</option>
+              <option>10 – 25 ألف دولار</option>
+              <option>25 – 50 ألف دولار</option>
+              <option>50 – 100 ألف دولار</option>
+              <option>أكثر من 100 ألف دولار</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>الجدول الزمني للمشروع</label>
+            <select>
+              <option value="">اختر جدولاً زمنيًا</option>
+              <option>في أسرع وقت</option>
+              <option>خلال شهر واحد</option>
+              <option>1 – 3 أشهر</option>
+              <option>3 – 6 أشهر</option>
+              <option>مرن</option>
+            </select>
+          </div>
+          <div class="field full"><label>وصف المشروع <span class="req">*</span></label><textarea required></textarea></div>
+          <div class="field full">
+            <label>مرفق (ملخص، طلب عرض، تصاميم أولية — اختياري)</label>
+            <input type="file">
+          </div>
+          <div class="full"><button type="submit" class="btn btn-solid"><i class="fa-solid fa-paper-plane"></i> إرسال الرسالة</button></div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE FORM ============ -->
+<section class="pad border-top" id="quote">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-eyebrow">تسعير سريع</div>
+        <h2>اطلب عرض سعر</h2>
+        <p class="sec-sub">طريقة سريعة للحصول على تسعير دون تعبئة النموذج الكامل.</p>
+      </div>
+    </div>
+
+    <form class="form-grid" onsubmit="event.preventDefault();">
+      <div class="field"><label>الاسم الكامل <span class="req">*</span></label><input type="text" required></div>
+      <div class="field"><label>البريد الإلكتروني <span class="req">*</span></label><input type="email" required></div>
+      <div class="field"><label>الشركة</label><input type="text"></div>
+      <div class="field">
+        <label>الخدمة المطلوبة <span class="req">*</span></label>
+        <select required id="serviceSelectQuote"><option value="">اختر خدمة</option></select>
+      </div>
+      <div class="field full">
+        <label>نطاق الميزانية</label>
+        <select>
+          <option value="">غير محدد</option>
+          <option>أقل من 5,000 $</option>
+          <option>5,000 – 15,000 $</option>
+          <option>15,000 – 40,000 $</option>
+          <option>أكثر من 40,000 $</option>
+        </select>
+      </div>
+      <div class="field full"><label>تفاصيل المشروع <span class="req">*</span></label><textarea required></textarea></div>
+      <div class="full"><button type="submit" class="btn btn-solid"><i class="fa-solid fa-paper-plane"></i> اطلب عرض سعر</button></div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ CONSULTATION FORM ============ -->
+<section class="pad border-top" id="consultation">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-eyebrow">بلا ضغط، بلا عروض بيع</div>
+        <h2>استشارة مجانية</h2>
+        <p class="sec-sub">مكالمة لمدة 30 دقيقة لمناقشة مشروعك.</p>
+      </div>
+    </div>
+
+    <form class="form-grid" onsubmit="event.preventDefault();">
+      <div class="field"><label>الاسم الكامل <span class="req">*</span></label><input type="text" required></div>
+      <div class="field"><label>البريد الإلكتروني <span class="req">*</span></label><input type="email" required></div>
+      <div class="field"><label>رقم الهاتف</label><input type="tel"></div>
+      <div class="field"><label>الشركة</label><input type="text"></div>
+      <div class="field full"><label>التاريخ المفضل</label><input type="date"></div>
+      <div class="field full"><label>ما الذي تود مناقشته؟</label><textarea></textarea></div>
+      <div class="full"><button type="submit" class="btn btn-solid"><i class="fa-solid fa-calendar-check"></i> جدولة استشارة مجانية</button></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="index.html" class="logo" data-logo="30"><span>CX1</span></a>
+        <p>وكالة برمجيات متميزة نبني مواقع إلكترونية وتطبيقات جوّال وأنظمة تخطيط موارد المؤسسات وحلول الأتمتة للشركات الطموحة.</p>
+        <div class="subscribe">
+          <input type="email" placeholder="بريدك الإلكتروني">
+          <button><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h4 class="mono">COMPANY</h4>
+        <ul>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="careers.html">الوظائف</a></li>
+          <li><a href="blog.html">المدونة</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4 class="mono">SERVICES</h4>
+        <ul>
+          <li><a href="services/custom-web-development.html">تطوير مواقع مخصصة</a></li>
+          <li><a href="services/ecommerce-development.html">تطوير المتاجر الإلكترونية</a></li>
+          <li><a href="services/wordpress-development.html">تطوير مواقع ووردبريس</a></li>
+          <li><a href="services/mobile-app-development.html">تطوير تطبيقات الجوال</a></li>
+          <li><a href="services/seo.html">تحسين محركات البحث</a></li>
+          <li><a href="services/it-consulting.html">الاستشارات التقنية والتحول الرقمي</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4 class="mono">RESOURCES</h4>
+        <ul>
+          <li><a href="portfolio.html">أعمالنا</a></li>
+          <li><a href="case-studies.html">دراسات الحالة</a></li>
+          <li><a href="technologies.html">التقنيات</a></li>
+          <li><a href="process.html">منهجية العمل</a></li>
+          <li><a href="faq.html">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4 class="mono">LEGAL</h4>
+        <ul>
+          <li><a href="privacy-policy.html">سياسة الخصوصية</a></li>
+          <li><a href="terms.html">الشروط والأحكام</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <p>© 2026 CX1. جميع الحقوق محفوظة.</p>
+      <div class="foot-social">
+        <a href="https://linkedin.com/company/cx1" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://twitter.com/cx1dev" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://github.com/cx1" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:hello@cx1.dev" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <p class="foot-credit mono">Built with Next.js / Tailwind CSS / Prisma</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script>
+  ['serviceSelectMain', 'serviceSelectQuote'].forEach(id => {
+    const sel = document.getElementById(id);
+    if(!sel) return;
+    CX1_SERVICES.forEach(([title]) => sel.insertAdjacentHTML('beforeend', `<option>${title}</option>`));
+    if(id === 'serviceSelectMain') sel.insertAdjacentHTML('beforeend', `<option>أخرى</option>`);
+  });
+</script>
+</body>
+</html>

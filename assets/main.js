@@ -1,3 +1,31 @@
+(function(){
+  const root = document.documentElement;
+  const toggle = document.getElementById('themeToggle');
+  const stored = localStorage.getItem('cx1-theme');
+
+  if (stored) root.setAttribute('data-theme', stored);
+
+  function syncIcon(){
+    const isLight = root.getAttribute('data-theme') === 'light';
+    if (toggle) toggle.innerHTML = isLight
+      ? '<i class="fa-solid fa-moon"></i>'
+      : '<i class="fa-solid fa-sun"></i>';
+  }
+  syncIcon();
+
+  if (toggle){
+    toggle.addEventListener('click', () => {
+      const isLight = root.getAttribute('data-theme') === 'light';
+      const next = isLight ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('cx1-theme', next);
+      syncIcon();
+    });
+  }
+})();
+
+
+
 /* ============ Logo mark (inline, reused everywhere) ============ */
 function cx1LogoSVG(size){
   return `<svg viewBox="0 0 100 100" fill="none" width="${size}" height="${size}">
